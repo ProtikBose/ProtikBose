@@ -1,14 +1,14 @@
 # 🚶 Phoenix Walkability Weather Risk — Live
 
-Updated: **Nov 28, 2026 at 18:00 Phoenix time**
+Updated: **Nov 29, 2026 at 13:15 Phoenix time**
 
 | Metric | Value |
 |---|---:|
-| Air temperature | 18.0°C |
-| Feels-like temperature | 15.0°C |
-| Relative humidity | 33% |
-| Wind speed | 7.9 km/h |
-| UV index | 0.0 |
+| Air temperature | 23.6°C |
+| Feels-like temperature | 21.2°C |
+| Relative humidity | 25% |
+| Wind speed | 5.4 km/h |
+| UV index | 3.75 |
 | Current walking risk | **Low** |
 | Uncomfortable walking hours in next 18h | 0 hours |
 | High-risk walking hours in next 18h | 0 hours |
