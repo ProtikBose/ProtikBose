@@ -1,13 +1,13 @@
 # 🚶 Phoenix Walkability Weather Risk — Live
 
-Updated: **Jan 01, 2027 at 19:30 Phoenix time**
+Updated: **Jan 02, 2027 at 04:00 Phoenix time**
 
 | Metric | Value |
 |---|---:|
-| Air temperature | 17.9°C |
-| Feels-like temperature | 14.6°C |
-| Relative humidity | 36% |
-| Wind speed | 11.3 km/h |
+| Air temperature | 10.5°C |
+| Feels-like temperature | 8.6°C |
+| Relative humidity | 92% |
+| Wind speed | 11.5 km/h |
 | UV index | 0.0 |
 | Current walking risk | **Low** |
 | Uncomfortable walking hours in next 18h | 0 hours |
